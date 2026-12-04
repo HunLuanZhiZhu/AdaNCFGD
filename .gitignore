@@ -1,0 +1,63 @@
+# Python cache directories
+__pycache__/
+*.pyc
+
+# IDE directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build and distribution directories
+build/
+dist/
+*.egg-info/
+model/
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Temporary files
+*.tmp
+*.temp
+test_package_import/
+generate_totp.py
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Type checking
+.mypy_cache/
+
+# pyenv
+.python-version
+
+# tox
+.tox/
+
+# Documentation
+*.html
+docs/_build/
+
+# Other temporary directories
+*.bak/
+*.old/
+
+# Train
+train_mnist.py

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-labelledby="title desc">
+  <title id="title">AdaNCFGD — Adaptive fractional-gradient optimization</title>
+  <desc id="desc">PyTorch research optimizers. Schematic of a parameter trajectory with two historical points and a current point.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="276" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111E31"/><stop offset="1" stop-color="#172F3A"/>
+    </linearGradient>
+    <marker id="history-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="#94AFC0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="current-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="#6DD5BB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1198" height="274" rx="18" fill="url(#background)" stroke="#42606B"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="58" y="45" width="36" height="4" rx="2" fill="#6DD5BB"/>
+    <text x="108" y="51" font-size="14" font-weight="600" letter-spacing="2.6" fill="#A4C6CF">FRACTIONAL OPTIMIZATION</text>
+    <text x="54" y="129" font-size="68" font-weight="700" letter-spacing="-2.4" fill="#F7FAFC">AdaNCFGD</text>
+    <text x="58" y="170" font-size="25" fill="#DCE8ED">Adaptive fractional-gradient descent</text>
+    <text x="58" y="210" font-size="18" fill="#9EB5C4">History-aware optimizers for PyTorch</text>
+    <path d="M670 44V231" stroke="#A7C8D0" stroke-opacity=".19"/>
+    <text x="735" y="57" fill="#A4C6CF" font-size="13" font-weight="600" letter-spacing="2">PARAMETER TRAJECTORY</text>
+    <path d="M730 141H1143" stroke="#7993A2" stroke-opacity=".45" stroke-width="1.5"/>
+    <path d="M775 125C830 67 1048 67 1104 125" fill="none" stroke="#94AFC0" stroke-width="2.5" stroke-linecap="round" marker-end="url(#history-arrow)"/>
+    <path d="M1097 155C1062 208 986 208 954 155" fill="none" stroke="#6DD5BB" stroke-width="2.8" stroke-linecap="round" marker-end="url(#current-arrow)"/>
+    <circle cx="765" cy="141" r="7" fill="#9EB5C4"/>
+    <circle cx="1110" cy="141" r="7" fill="#9EB5C4"/>
+    <circle cx="945" cy="141" r="19" fill="#6DD5BB" fill-opacity=".13"/>
+    <circle cx="945" cy="141" r="9" fill="#6DD5BB"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle">
+      <text x="765" y="176" fill="#DCE8ED">θ<tspan baseline-shift="sub" font-size="14">k−2</tspan></text>
+      <text x="1110" y="176" fill="#DCE8ED">θ<tspan baseline-shift="sub" font-size="14">k−1</tspan></text>
+      <text x="945" y="112" fill="#87E1CB" font-weight="700">θ<tspan baseline-shift="sub" font-size="14">k</tspan></text>
+    </g>
+    <text x="945" y="241" text-anchor="middle" font-size="14" fill="#A4C6CF">Historical positions · Current state</text>
+  </g>
+</svg>
